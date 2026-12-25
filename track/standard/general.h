@@ -6,7 +6,12 @@
 #pragma once
 
 #include <opencv2/opencv.hpp>
+#if __has_include(<filesystem>)
 #include <filesystem>
+#else
+#include <experimental/filesystem>
+namespace std { namespace filesystem = std::experimental::filesystem; }
+#endif
 #include "../../include/common.hpp"
 class General{
 public:
