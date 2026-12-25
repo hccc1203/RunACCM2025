@@ -69,6 +69,7 @@ target_link_libraries(icar
 	${PPNC_LIBRARIES}
 	${ONNX_LIBRARIES}
 	pthread
+	stdc++fs
 	${SERIAL_LDFLAGS}
 )
 
